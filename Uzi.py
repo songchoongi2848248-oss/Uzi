@@ -74,7 +74,7 @@ def encrypt_file(paraphrase, filename):
     # the initialization vector
     for i in range(16):
         # For iterating 16 times to give a true random value to the initialization vector
-        iv += chr(Random(0,255)
+        iv += chr(Random)(0,255)
     encryptor= AES.new(paraphrase, AES.MODE_CBC, iv)
     # Calls AES function parses the paraphrase , the mode and the initialization vector
 
